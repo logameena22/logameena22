@@ -1,16 +1,35 @@
-## Hi there 👋
+Hi there 👋, I'm Logameena!
 
-<!--
-**logameena22/logameena22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BCA Student | Aspiring Data Engineer
 
-Here are some ideas to get you started:
+👩‍💻 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Currently learning Data Engineering.
+- Interested in data processing, databases, and automation.
+- Building practical projects and improving my technical skills.
+- Working on my final-year project: SolarHeal – Self-Healing Solar Data Pipeline.
+
+🛠️ Technologies I'm Learning
+
+- Programming: Python
+- Database: SQL, PostgreSQL
+- Data Processing: Pandas
+- Data Engineering: ETL, Data Warehousing, Apache Spark
+- Tools: Git, GitHub, Linux, Docker
+- Cloud: AWS / Azure (Fundamentals)
+
+🎯 2027 Goals
+
+- Strengthen my Data Engineering skills.
+- Complete industry-relevant certifications.
+- Build real-world projects.
+- Improve my SQL and Python skills.
+- Prepare for IT placements.
+
+📂 Projects
+
+- SolarHeal: Self-Healing Solar Data Pipeline (Final-Year Project)
+
+📫 Connect with Me
+
+- GitHub: "@logameena22" (https://github.com/logameena22)
